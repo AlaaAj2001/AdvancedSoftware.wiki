@@ -1,4 +1,6 @@
 **  Environmental Alerts Feature:**
+
+
 Overview:
 The EcoTrack application implements an Environmental Alerts feature, allowing users to receive notifications about significant changes or concerning trends in environmental data. Users have the ability to configure alert thresholds based on their interests.
 
@@ -29,7 +31,11 @@ The 'alerts' table stores information about various alerts, including their type
 Timestamps:
 
 
-Community Reporting feature:
+**Community Reporting feature:**
+
+
+
+
 The Community Reporting feature empowers users to actively participate in environmental monitoring. Users can report various environmental issues, such as pollution, deforestation, or wildlife endangerment, contributing to a collective effort in identifying and addressing environmental challenges.
 Report Controller (reportController.js):
 •	createReport Method:
