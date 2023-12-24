@@ -1,10 +1,10 @@
-**  Environmental Alerts Feature:**
+**Environmental Alerts Feature:**
 
 
 Overview:
 The EcoTrack application implements an Environmental Alerts feature, allowing users to receive notifications about significant changes or concerning trends in environmental data. Users have the ability to configure alert thresholds based on their interests.
 
-alertController.js:
+•       alertController.js:
 •	Manages the logic for retrieving alerts, acting as a bridge between the routing layer and the data model.
 •	Includes methods like getAlertsByType and getAllAlerts to handle specific alert-related functionalities.
 
