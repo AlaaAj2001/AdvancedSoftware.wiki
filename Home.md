@@ -36,6 +36,8 @@ Technologies Used:
 1. Backend Framework: Node.js with Express
 2. Database: MySql, knex.
 3. Xampp
+4.postman
+5.GitHub
 
 ## project structure 
 1. *Controllers Folder:*
