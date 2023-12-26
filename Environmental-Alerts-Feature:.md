@@ -43,9 +43,10 @@ Users can access the Environmental Alerts feature through the EcoTrack applicati
 
 ![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/9330c3f2-3049-4187-b05b-ca4751e07220)
 
-![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/15b143e5-abf6-4a0c-a28c-0583bbb26d62)
+![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/2b12730f-3b1e-4f19-9190-35a5b08f3dec)
 
 
-![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/d93194b8-35c4-4354-9efe-70ea5e99d09c)
+![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/519ab3f6-17ff-4228-ae1b-b800af4de75e)
+
 
 
