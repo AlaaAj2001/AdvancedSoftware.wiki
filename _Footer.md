@@ -1,0 +1,2 @@
+# usage:
+Users can access the Environmental Alerts feature through the EcoTrack application interface or API, customizing alert settings to receive notifications aligned with their environmental concerns.
