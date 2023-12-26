@@ -38,3 +38,7 @@ Database Schema:
 'alerts' table includes columns for alert type, description, and timestamps.
 ###  usage:
 Users can access the Environmental Alerts feature through the EcoTrack application interface or API, customizing alert settings to receive notifications aligned with their environmental concerns.
+
+
+
+![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/9330c3f2-3049-4187-b05b-ca4751e07220)
