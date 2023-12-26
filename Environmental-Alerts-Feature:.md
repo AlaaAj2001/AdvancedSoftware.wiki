@@ -36,5 +36,5 @@ Routes (alertRoutes.js): Defines API routes related to alerts.
 Database Schema:
 
 'alerts' table includes columns for alert type, description, and timestamps.
-# usage:
+###  usage:
 Users can access the Environmental Alerts feature through the EcoTrack application interface or API, customizing alert settings to receive notifications aligned with their environmental concerns.
