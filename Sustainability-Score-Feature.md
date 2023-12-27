@@ -3,30 +3,30 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
 
 # Key Components
 ## 1. Score Calculation Logic
-### * Description: 
+### Description: 
        Calculates the sustainability score for each user.
-### * Components:
-       **- calculateFinalScoreForAllUsers:** Calculates scores for all users.
+### Components:
+       **calculateFinalScoreForAllUsers:** Calculates scores for all users.
 
 ## 2. Data Analysis
-### * Description: 
+### Description: 
        Analyzes user data to derive insights.
-### * Components:
-       **- getEntryCountByUsername:** Counts the number of entries made by a user.
-       **- getMostEnteredDataTypeByUsername:** Identifies the most frequently entered data type.
+### Components:
+       **getEntryCountByUsername:** Counts the number of entries made by a user.
+       **getMostEnteredDataTypeByUsername:** Identifies the most frequently entered data type.
 
 ## 3. Database Interaction
-### * Description: 
+### Description: 
        Manages the storage and retrieval of sustainability scores.
-### * Components:
-       **- updateOrCreateSustainabilityScore:** Updates or creates a sustainability score record.
-       **- getAllSustainabilityScores:** Retrieves all sustainability scores.
+### Components:
+       **updateOrCreateSustainabilityScore:** Updates or creates a sustainability score record.
+       **getAllSustainabilityScores:** Retrieves all sustainability scores.
 
 ## 4. User Information Retrieval
-### * Description: 
+### Description: 
        Retrieves user information based on sustainability metrics.
 ### * Components:
-       **- getUserInfoByMostEnteredDataType:** Fetches users with the most entered data type.
+       **getUserInfoByMostEnteredDataType:** Fetches users with the most entered data type.
 
 #Functionality
 ## 1. Sustainability Score Calculation
