@@ -46,7 +46,7 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
 **Description:** 
       Retrieves user information based on sustainability metrics.
 
-**Use Case: **
+**Use Case:**
       Helps identify users contributing significantly to specific data types.
 
 ## 3. Database Management
@@ -71,3 +71,4 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
 
 # Usage
 Users can access their sustainability scores through the EcoTrack application interface or API, gaining insights into their environmental contributions. The feature encourages users to contribute more data and improve their sustainability scores.
+![Screenshot 2023-12-27 235409](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114425831/82694f12-9c09-4fc5-b561-0436c79ff597)
