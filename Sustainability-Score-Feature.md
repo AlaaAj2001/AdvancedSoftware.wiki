@@ -69,6 +69,14 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
 
 **Routes** (sustainabilityScoreRoutes.js): Defines API routes related to sustainability scores.
 
+# Endpoints
+The Sustainability Score feature in the EcoTrack platform provides access to key information through the following endpoint:
+
+### Get All Sustainability Scores:
+**Endpoint:** GET /api/scores/all
+
+**Description:** Retrieve sustainability scores for all users in the system and the most entered data type for each user.
+
 # Usage
 Users can access their sustainability scores through the EcoTrack application interface or API, gaining insights into their environmental contributions. The feature encourages users to contribute more data and improve their sustainability scores.
 ![Screenshot 2023-12-27 235409](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114425831/82694f12-9c09-4fc5-b561-0436c79ff597)
