@@ -3,7 +3,7 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
 
 # Key Components
 ## 1. Score Calculation Logic
-### Description: 
+**Description:** 
        Calculates the sustainability score for each user.
 ### Components:
        calculateFinalScoreForAllUsers: Calculates scores for all users.
