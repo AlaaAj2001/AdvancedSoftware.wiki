@@ -20,5 +20,4 @@ Weather Forecast:
 Endpoint: https://api.openweathermap.org/data/2.5/forecast
 Parameters: q (city name), appid (API key), units (temperature units, e.g., metric)
 
-![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/47808cfc-ab37-4f69-9d5b-1685f8dcde44)
-
+![image](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114437790/91e9c2e3-cf7e-4f49-b9a5-5f441f92cecc)
