@@ -23,9 +23,9 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
        getAllSustainabilityScores: Retrieves all sustainability scores.
 
 ## 4. User Information Retrieval
-### Description: 
+**Description:**
        Retrieves user information based on sustainability metrics.
-### * Components:
+**Components:**
        getUserInfoByMostEnteredDataType: Fetches users with the most entered data type.
 
 # Functionality
@@ -48,13 +48,15 @@ The Sustainability Score feature in EcoTrack provides users with a comprehensive
       Enables the update of scores and retrieval for analysis.
 
 # Implementation Details
-**1. Database Tables**
+## 1. Database Tables
 **Table:** 'sustainability_scores'
 **Columns:** Username, finalScore, mostEnteredDataType, timestamps.
 
 ## 2. Code Components
 **Controller** (sustainabilityScoreController.js): Manages score-related logic.
+
 **Model** (sustainabilityScoreModel.js): Interacts with the database for score data.
+
 **Routes** (sustainabilityScoreRoutes.js): Defines API routes related to sustainability scores.
 
 # Usage
