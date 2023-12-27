@@ -38,7 +38,7 @@ http://localhost:3000/api/profile/login
 }
 
 * search By Location
-http://localhost:3000/api/profile/byLocation/Nablus
+http://localhost:3000/api/profile/byLocation/:location
 
 * search By Interest
 http://localhost:3000/api/profile/search/:interest
