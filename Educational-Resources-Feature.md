@@ -15,6 +15,36 @@ The feature empowers users to actively contribute to the platform by adding, upd
 ## 3. Database Operations
 The system efficiently interacts with the database, employing methods like getAllResources, getResourceById, createResource, updateResource, and deleteResource to store and retrieve educational resources.
 
+#Endpoints
+The Educational Resources API in the EcoTrack platform offers different endpoints for managing educational content. Here are the key endpoints used for interacting with educational resources:
+
+### Get All Educational Resources:
+**Endpoint:** GET http://localhost:3000/api/educational-resources
+
+**Description:** Retrieves a list of all available educational resources.
+
+### Get Educational Resource by ID:
+**Endpoint:** GET http://localhost:3000/api/educational-resources/:resourceId
+
+**Description:** Fetches details of a specific educational resource identified by its resource ID.
+
+### Create Educational Resource:
+**Endpoint:** POST http://localhost:3000/api/educational-resources
+
+**Description:** Adds a new educational resource to the platform.
+
+### Update Educational Resource:
+**Endpoint:** PUT http://localhost:3000/api/educational-resources/:resourceId
+
+**Description:** Modifies the details of a specific educational resource identified by its resource ID.
+
+### Delete Educational Resource:
+**Endpoint:** DELETE http://localhost:3000/api/educational-resources/:resourceId
+
+**Description:** Removes a specific educational resource from the platform based on its resource ID.
+
+These endpoints allow users to perform various operations related to educational resources, such as retrieval, creation, updating, and deletion, providing comprehensive functionality for managing educational content within the EcoTrack system.
+
 # Usage
 Users seamlessly interact with the Educational Resources feature either through the EcoTrack application interface or the API. The feature enables users to explore, contribute, and manage educational resources, fostering a collaborative learning environment.
 ![add_edu](https://github.com/AlaaAj2001/AdvancedSoftware/assets/114425831/b8924347-a05c-4ec7-b3bf-42a31814763a)
